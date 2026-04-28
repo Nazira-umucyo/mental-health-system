@@ -1,0 +1,2 @@
+Patient: Mutesi Ange, Age: 28, Diagnosis: anxiety
+Therapist: Dr. Karangwa Pascal, Age: 45, Specialty: anxiety disorders

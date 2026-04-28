@@ -10,5 +10,11 @@ public class Main {
         System.out.println("Diagnosis: " + patient.getDiagnosis());
         therapist.displayInfo();
         System.out.println("Specialty: " + therapist.getSpecialty());
+
+        FileManager.saveToFile("clinic_data.txt", "Patient: " + patient.getName() + ", Age: " + patient.getAge() + ", Diagnosis: " + patient.getDiagnosis());
+        FileManager.saveToFile("clinic_data.txt", "Therapist: " + therapist.getName() + ", Age: " + therapist.getAge() + ", Specialty: " + therapist.getSpecialty());
+
+        System.out.println("reading from a file");
+        FileManager.readFromFile("clinic_data.txt");
     }
 }
